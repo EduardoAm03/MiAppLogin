@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MiAppLogin</string>
+    <string name="hint_usuario">Usuario</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="btn_login">INGRESAR</string>
+    <string name="btn_cerrar_sesion">Cerrar Sesión</string>
+    <string name="msg_bienvenido">¡Bienvenido!</string>
+    <string name="msg_bienvenido_formato">¡Bienvenido, %1$s!</string>
+    <string name="error_usuario_requerido">El usuario es requerido</string>
+    <string name="error_password_requerida">La contraseña es requerida</string>
+    <string name="error_credenciales">Usuario o contraseña incorrectos</string>
+    <string name="dialog_cerrar_titulo">Cerrar Sesión</string>
+    <string name="dialog_cerrar_mensaje">¿Seguro que deseas cerrar sesión?</string>
+    <string name="si">Sí</string>
+    <string name="cancelar">Cancelar</string>
+</resources>
